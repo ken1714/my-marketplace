@@ -1,0 +1,26 @@
+{
+  "name": "my-marketplace",
+  "private": true,
+  "packageManager": "pnpm@11.5.0",
+  "scripts": {
+    "lint:md": "markdownlint-cli2 '**/*.md' '#node_modules'",
+    "format:md": "prettier --write '**/*.md'",
+    "prepare": "husky"
+  },
+  "lint-staged": {
+    "*.md": [
+      "prettier --write",
+      "markdownlint-cli2"
+    ]
+  },
+  "volta": {
+    "node": "24.0.0",
+    "pnpm": "11.5.0"
+  },
+  "devDependencies": {
+    "husky": "^9.1.7",
+    "lint-staged": "^17.0.5",
+    "markdownlint-cli2": "^0.22.1",
+    "prettier": "^3.8.3"
+  }
+}

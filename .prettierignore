@@ -1,0 +1,2 @@
+# prettierのテーブル列パディングを防ぐためMarkdownを除外
+**/*.md
