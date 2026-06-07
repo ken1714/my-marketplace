@@ -1,0 +1,13 @@
+{
+  "name": "my-marketplace",
+  "owner": {
+    "name": "ken1714"
+  },
+  "plugins": [
+    {
+      "name": "my-github",
+      "source": "./plugins/my-github",
+      "description": "保護ブランチへの誤コミット防止・prefix 付きコミット・PR テンプレート自動入力を提供する GitHub ワークフロー自動化プラグイン"
+    }
+  ]
+}
