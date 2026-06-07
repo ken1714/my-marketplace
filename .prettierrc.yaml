@@ -1,0 +1,3 @@
+proseWrap: preserve # 日本語テキストの自動改行を防ぐ
+tabWidth: 2
+printWidth: 120

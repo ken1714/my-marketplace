@@ -1,0 +1,74 @@
+default: false # 全ルールを明示するため default は false にし、個別に制御
+
+# --- Headings ---
+heading-increment: true         # MD001: 見出しレベルは1段階ずつ増やす
+heading-style: true             # MD003: 見出しスタイルの一貫性（ATX形式）
+no-duplicate-heading:           # MD024: 重複見出し（同一親配下のみ禁止）
+  siblings_only: true
+single-title: true              # MD025: トップレベル見出しは1つ
+no-trailing-punctuation: false  # MD026: 日本語見出しに句読点が含まれることがあるため無効
+blanks-around-headings: true    # MD022: 見出しの前後に空行を入れる
+heading-start-left: true        # MD023: 見出しは行頭から始める
+no-emphasis-as-heading: true    # MD036: 強調（**太字**）を見出しの代わりに使わない
+first-line-heading: false       # MD041: 先頭行が見出しでなくてよい（CLAUDE.md 等）
+
+# --- Lists ---
+ul-style: true                  # MD004: 箇条書きスタイルの一貫性
+list-indent: true               # MD005: リスト項目のインデントの一貫性
+ul-indent: true                 # MD007: 箇条書きのインデント
+ol-prefix: true                 # MD029: 番号付きリストのプレフィックス
+list-marker-space: true         # MD030: リストマーカー後のスペース
+blanks-around-lists: true       # MD032: リストの前後に空行を入れる
+
+# --- Code ---
+commands-show-output: true      # MD014: コマンドにはその出力も示す
+fenced-code-language: true      # MD040: コードブロックに言語を指定する
+code-block-style: true          # MD046: コードブロックのスタイル一貫性
+code-fence-style: true          # MD048: コードフェンス文字の一貫性（``` or ~~~）
+blanks-around-fences: true      # MD031: コードブロックの前後に空行を入れる
+no-space-in-code: true          # MD038: インラインコード内の前後スペースを禁止
+
+# --- Links & Images ---
+no-bare-urls: true              # MD034: URL はリンク形式にする
+no-empty-links: true            # MD042: 空リンクを禁止
+no-alt-text: true               # MD045: 画像には alt テキストを付ける
+link-fragments: true            # MD051: リンクフラグメントが有効であること
+reference-links-images: true    # MD052: 参照リンク・画像のラベルが定義済みであること
+link-image-reference-definitions: true # MD053: 参照定義が使われていること
+link-image-style: true          # MD054: リンク・画像のスタイル一貫性
+
+# --- Tables ---
+blanks-around-tables: true      # MD058: テーブルの前後に空行を入れる
+table-pipe-style: true          # MD055: テーブルのパイプスタイル一貫性
+table-column-count: true        # MD056: テーブルの列数一貫性
+table-column-style: false       # MD060: 列幅パディングを強制しない（コンパクトテーブルを許容）
+
+# --- Whitespace & Formatting ---
+no-trailing-spaces: true        # MD009: 行末スペースを禁止
+no-hard-tabs: true              # MD010: タブ文字を禁止
+no-multiple-blanks: true        # MD012: 連続する空行を禁止
+line-length: false              # MD013: 日本語長文のため行長制限を無効化
+no-missing-space-atx: true      # MD018: ATX 見出しの # 後にスペースを入れる
+no-multiple-space-atx: true     # MD019: ATX 見出しの # 後のスペースは1つ
+no-missing-space-closed-atx: true  # MD020: 閉じ ATX 見出しの # 前後にスペースを入れる
+no-multiple-space-closed-atx: true # MD021: 閉じ ATX 見出しの # 前後のスペースは1つ
+no-multiple-space-blockquote: true # MD027: 引用符後のスペースは1つ
+no-blanks-blockquote: true      # MD028: 引用ブロック内の空行を禁止
+single-trailing-newline: true   # MD047: ファイル末尾は改行1つ
+
+# --- Emphasis ---
+no-reversed-links: true         # MD011: リンク構文の誤り（[]() の逆）を禁止
+no-space-in-emphasis: true      # MD037: 強調マーカー内の前後スペースを禁止
+no-space-in-links: true         # MD039: リンクテキスト内の前後スペースを禁止
+emphasis-style: true            # MD049: 強調スタイルの一貫性（* or _）
+strong-style: true              # MD050: 太字スタイルの一貫性（** or __）
+
+# --- Horizontal Rules ---
+hr-style: true                  # MD035: 水平線のスタイル一貫性
+
+# --- HTML ---
+no-inline-html: true            # MD033: インライン HTML を禁止
+
+# --- Misc ---
+proper-names: false             # MD044: 固有名詞の大文字小文字（日本語リポジトリでは不要）
+required-headings: false        # MD043: 必須見出し構造（特定構造を強制しない）
