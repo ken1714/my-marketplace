@@ -3,7 +3,6 @@ name: commit
 description: 保護ブランチへのコミットを阻止しながら、prefix 付きコミットを安全に実行する
 argument-hint: "[コミットメッセージ]"
 allowed-tools: [Bash]
-disable-model-invocation: true
 ---
 
 # 安全なコミット

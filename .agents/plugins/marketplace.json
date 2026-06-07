@@ -1,0 +1,20 @@
+{
+  "name": "my-marketplace",
+  "interface": {
+    "displayName": "My Marketplace"
+  },
+  "plugins": [
+    {
+      "name": "my-github",
+      "source": {
+        "source": "local",
+        "path": "./plugins/my-github"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    }
+  ]
+}

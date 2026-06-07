@@ -1,0 +1,9 @@
+{
+  "name": "my-github",
+  "description": "保護ブランチへの誤コミット防止・prefix 付きコミット・PR テンプレート自動入力を提供する GitHub ワークフロー自動化プラグイン",
+  "author": {
+    "name": "ken1714"
+  },
+  "repository": "https://github.com/ken1714/my-marketplace",
+  "skills": "./skills"
+}
