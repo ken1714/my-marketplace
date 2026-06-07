@@ -19,8 +19,16 @@ Claude Code 向け GitHub ワークフロー自動化プラグイン。
 
 ## インストール
 
+### Claude Code
+
 ```sh
 /plugin install my-github@ken1714/my-marketplace
+```
+
+### Codex
+
+```sh
+codex plugin marketplace add .agents/plugins
 ```
 
 ## 各スキルの詳細

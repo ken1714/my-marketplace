@@ -3,7 +3,6 @@ name: create-pr
 description: リポジトリの PR テンプレートを自動検出し、gh CLI で PR を作成する
 argument-hint: "[PRタイトル]"
 allowed-tools: [Bash, Read]
-disable-model-invocation: true
 ---
 
 # GitHub プルリクエスト作成
